@@ -1,0 +1,47 @@
+{
+  "name": "command-map-mcp",
+  "version": "0.1.0",
+  "description": "AI 업무 필수 명령어 맵 MCP — 6개 도메인 120개 업무를 6-파트 템플릿(역할→목표→맥락→작업→출력→검증) 실전 프롬프트로 꺼내 쓰는 MCP 서버. An MCP server that turns 120 professional tasks across 6 domains into ready-to-run structured prompts.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "cmdmap-mcp": "src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "prompts",
+    "prompt-library",
+    "prompt-engineering",
+    "ai",
+    "productivity",
+    "korean",
+    "command-map"
+  ],
+  "author": "Vinsenzo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinsenzo83/command-map-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vinsenzo83/command-map-mcp/issues"
+  },
+  "homepage": "https://github.com/vinsenzo83/command-map-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
