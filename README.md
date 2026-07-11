@@ -25,17 +25,19 @@
 - `cmdmap_list` — 맵 조회. `{domain?}` 주면 해당 도메인만.
 - `cmdmap_build` — `{task, context?, goal?}` → 완성된 실전 프롬프트 텍스트 반환. 업무 id 오타는 유사검색으로 안내.
 
-## 등록 (Claude Code)
+## 설치 (Claude Code)
 
 ```bash
-claude mcp add cmdmap -- node /Users/vinsenzo/command-map-mcp/src/index.js
+claude mcp add cmdmap -- npx -y command-map-mcp
 ```
 
 또는 `~/.claude.json`의 `mcpServers`에 직접:
 
 ```json
-"cmdmap": { "type": "stdio", "command": "node", "args": ["/Users/vinsenzo/command-map-mcp/src/index.js"], "env": {} }
+"cmdmap": { "type": "stdio", "command": "npx", "args": ["-y", "command-map-mcp"], "env": {} }
 ```
+
+> npm: [`command-map-mcp`](https://www.npmjs.com/package/command-map-mcp) · MIT
 
 ## 구조
 
